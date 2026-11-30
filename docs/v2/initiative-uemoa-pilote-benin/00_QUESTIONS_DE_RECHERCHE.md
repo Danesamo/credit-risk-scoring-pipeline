@@ -101,6 +101,6 @@ Les questions de recherche ne sont pas posées telles quelles aux professionnels
 | G. Pays pilote | section de synthèse (D-015) | ✅ 29/10/2026 | [G_PAYS_PILOTE.md](G_PAYS_PILOTE.md) |
 | **Point de décision 1 : périmètre provisoire** | | ✅ 22/11/2026 | [POINT_DECISION_1.md](POINT_DECISION_1.md), décisions D-016 à D-020 |
 | **C + E fusionnés : données et accès** (voies du verrou Q-11, dont PI-SPI) | technical | ✅ 22/11/2026 (sources non vérifiées) | [research-donnees-et-acces](research-donnees-et-acces/research-donnees-et-acces.md) |
-| F. Littérature scientifique seule (le volet concurrence est traité par Q21) | academic-lit | ⬜ À faire | |
+| F. Littérature scientifique seule (le volet concurrence est traité par Q21) | academic-lit | ✅ 30/11/2026 (preuves faibles : 4 affirmations clés sur 16 ont une 2e source) | [research-axe-f-litterature-scientifique](research-axe-f-litterature-scientifique/research-axe-f-litterature-scientifique.md) |
 | D. Emprunteurs | user-voice + terrain | ⬜ À faire | |
 | **Point de décision 2 : périmètre définitif** | | ⬜ À faire | Synthèse générale, réponses à Q-01 à Q-06 |
